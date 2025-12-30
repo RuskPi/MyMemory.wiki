@@ -1,7 +1,7 @@
 # **twitchは字幕機能とか自動翻訳が配信者側でしか制御できないので、自分で字幕を付ける方法（備忘）**
 
-### チャット欄リアルタイム翻訳(没入型翻訳)
-https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja
+### チャット欄リアルタイム翻訳([没入型翻訳](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja))
+
 
 ### 配信音声翻訳(Speech Translator)
 https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja
