@@ -9,8 +9,7 @@ speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に�
 <img width="962" height="873" alt="image" src="https://github.com/user-attachments/assets/707920a5-0141-42d4-b94c-2543f4abb483" />
 
 
-
-### 隠しライトモード(stylus)
+# おまけ### 隠しライトモード(stylus)
 stylusを入れることでWebページのCSS（スタイルシート）を拡張機能で上書きすることができる。
 https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
 
