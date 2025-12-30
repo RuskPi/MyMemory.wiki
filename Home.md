@@ -14,7 +14,7 @@ chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
 https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
 
 speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusという拡張機能を用い、twitchのスタイルシートを上書き。
-外見はダークモード状態だがspeach translaterにはライトモードと識別されるように設定。
+外見はダークモード状態だがspeach translatorにはライトモードと識別されるように設定。
 
 拡張機能の管理からスタイルの新規作成
 以下のように記載
