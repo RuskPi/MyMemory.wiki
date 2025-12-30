@@ -1,2 +1,2 @@
 ### Wikiリンク
-### [Twitchの配信音声に視聴者側で字幕を設定する方法(備忘録)](https://github.com/RuskPi/MyMemory/wiki/Twitch%E3%81%AE%E9%85%8D%E4%BF%A1%E9%9F%B3%E5%A3%B0%E3%81%AB%E8%A6%96%E8%81%B4%E8%80%85%E5%81%B4%E3%81%A7%E5%AD%97%E5%B9%95%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95(%E5%82%99%E5%BF%98%E9%8C%B2))
+### [Twitch‐視聴者字幕設定‐備忘録](https://github.com/RuskPi/MyMemory/wiki/Twitch%E2%80%90%E8%A6%96%E8%81%B4%E8%80%85%E5%AD%97%E5%B9%95%E8%A8%AD%E5%AE%9A%E2%80%90%E5%82%99%E5%BF%98%E9%8C%B2)
