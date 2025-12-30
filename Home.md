@@ -6,16 +6,17 @@ Twitchのコメント欄をリアルタイムで翻訳してくれる拡張機�
 
 
 ### 配信音声翻訳([Speech Translator](https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja))
-
+配信の音声を翻訳することができる拡張機能。正確にはPCに流れる音声を翻訳する。
 speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に合わせた初期設定を実施
 <img width="962" height="873" alt="image" src="https://github.com/user-attachments/assets/707920a5-0141-42d4-b94c-2543f4abb483" />
 
 
 
 ### 隠しライトモード(stylus)
+stylusを入れることでWebページのCSS（スタイルシート）を拡張機能で上書きすることができる。
 https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
 
-speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusという拡張機能を用い、twitchのスタイルシートを上書き。
+speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusというを用いてtwitchのスタイルシートを上書き。
 外見はダークモード状態だがspeach translatorにはライトモードと識別されるように設定。
 
 拡張機能の管理からスタイルの新規作成
@@ -59,7 +60,3 @@ speach translatorはtwitchがダークモード状態だと、字幕背景が透
 <img width="816" height="179" alt="image" src="https://github.com/user-attachments/assets/473e7552-40b0-4982-8b92-4514f05bca16" />
 
 
-
-
-
-***
