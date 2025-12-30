@@ -1,15 +1,15 @@
-### チャット欄リアルタイム翻訳([没入型翻訳](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja))
+# チャット欄リアルタイム翻訳([没入型翻訳](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja))
 Twitchのコメント欄をリアルタイムで翻訳してくれる拡張機能。初期設定はMicrosoft翻訳。ほかにも選択肢はあるが、Microsoft翻訳かGoogle翻訳でないと、
 視聴者の多い配信ではスピードが追い付かない
 
 
-### 配信音声翻訳([Speech Translator](https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja))
+# 配信音声翻訳([Speech Translator](https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja))
 配信の音声を翻訳することができる拡張機能。正確にはPCに流れる音声を翻訳する。
 speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に合わせた初期設定を実施
 <img width="962" height="873" alt="image" src="https://github.com/user-attachments/assets/707920a5-0141-42d4-b94c-2543f4abb483" />
 
 
-# おまけ### 隠しライトモード(stylus)
+# おまけ 隠しライトモード(stylus)
 stylusを入れることでWebページのCSS（スタイルシート）を拡張機能で上書きすることができる。
 https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
 
