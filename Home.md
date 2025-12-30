@@ -6,11 +6,14 @@
 ### 配信音声翻訳(Speech Translator)
 https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja
 
+speach translatorを入れたら↑のページにアクセスし、各方法で設定。
 chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
-speach translaterを入れたら↑のページにアクセスし、各方法で設定。
+
 
 ### 隠しライトモード(stylus)
-speach translaterはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusという拡張機能を用い、twitchのスタイルシートを上書き。
+https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
+
+speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusという拡張機能を用い、twitchのスタイルシートを上書き。
 外見はダークモード状態だがspeach translaterにはライトモードと識別されるように設定。
 
 拡張機能の管理からスタイルの新規作成
