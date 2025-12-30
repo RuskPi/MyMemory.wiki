@@ -6,8 +6,9 @@ https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfh
 ### 配信音声翻訳(Speech Translator)
 https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja
 
-speach translatorを入れたら↓のページにアクセスし、各方法で設定。
-[リンク](chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html)
+speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に合わせた初期設定を実施
+<img width="962" height="873" alt="image" src="https://github.com/user-attachments/assets/707920a5-0141-42d4-b94c-2543f4abb483" />
+
 
 
 ### 隠しライトモード(stylus)
