@@ -11,8 +11,6 @@ speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に�
 
 # おまけ 隠しライトモード([stylus](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=))
 stylusを入れることでWebページのCSS（スタイルシート）を拡張機能で上書きすることができる。
-https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=
-
 speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusというを用いてtwitchのスタイルシートを上書き。
 外見はダークモード状態だがspeach translatorにはライトモードと識別されるように設定。
 
