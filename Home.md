@@ -1,15 +1,15 @@
-**twitchは字幕機能とか自動翻訳が配信者側でしか制御できないので、自分で字幕を付ける方法（備忘）**
+# **twitchは字幕機能とか自動翻訳が配信者側でしか制御できないので、自分で字幕を付ける方法（備忘）**
 
-チャット欄リアルタイム翻訳
+### チャット欄リアルタイム翻訳()
 [immersivetranslate.com/ja/](https://t.co/cNm1qoY4hA)
 
-配信音声翻訳
+### 配信音声翻訳(speachTranslater)
 chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
 
 speach translaterを入れたら↑のページにアクセスし、各方法で設定。
 
+### 隠しライトモード(stylus)
 speach translaterはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusという拡張機能を用い、twitchのスタイルシートを上書き。
-
 外見はダークモード状態だがspeach translaterにはライトモードと識別されるように設定。
 
 拡張機能の管理からスタイルの新規作成
