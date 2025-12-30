@@ -3,7 +3,8 @@
 ### チャット欄リアルタイム翻訳()
 [immersivetranslate.com/ja/](https://t.co/cNm1qoY4hA)
 
-### 配信音声翻訳(speachTranslater)
+### 配信音声翻訳(Speech Translator)
+https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja
 chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
 
 speach translaterを入れたら↑のページにアクセスし、各方法で設定。
