@@ -5,8 +5,8 @@
 
 ### 配信音声翻訳(Speech Translator)
 https://chromewebstore.google.com/detail/speech-translator/jodfjmaiakpnmeddgpeflpafebmlhppn?hl=ja
-chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
 
+chrome-extension://jodfjmaiakpnmeddgpeflpafebmlhppn/options.html#instruction
 speach translaterを入れたら↑のページにアクセスし、各方法で設定。
 
 ### 隠しライトモード(stylus)
