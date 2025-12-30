@@ -1,5 +1,3 @@
-# **twitchで音声字幕を付ける方法（備忘）**
-
 ### チャット欄リアルタイム翻訳([没入型翻訳](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja))
 Twitchのコメント欄をリアルタイムで翻訳してくれる拡張機能。初期設定はMicrosoft翻訳。ほかにも選択肢はあるが、Microsoft翻訳かGoogle翻訳でないと、
 視聴者の多い配信ではスピードが追い付かない
