@@ -1,5 +1,5 @@
 # チャット欄リアルタイム翻訳([没入型翻訳](https://chromewebstore.google.com/detail/immersive-translate-trans/bpoadfkcbjbfhfodiogcnhhhpibjhbnh?hl=ja))
-Twitchのコメント欄をリアルタイムで翻訳してくれる拡張機能。初期設定はMicrosoft翻訳。ほかにも選択肢はあるが、Microsoft翻訳かGoogle翻訳でないと、  
+Twitchのコメント欄をリアルタイムで翻訳してくれる拡張機能。初期設定はMicrosoft翻訳。ほかにも選択肢はあるが、  Microsoft翻訳かGoogle翻訳でないと、
 視聴者の多い配信ではスピードが追い付かない  
 
 
@@ -11,7 +11,7 @@ speach translatorを入れたら設定を開き、INSTRUCTIONから各環境に�
 
 # おまけ 隠しライトモード([stylus](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=ja&utm_source=))
 stylusを入れることでWebページのCSS（スタイルシート）を拡張機能で上書きすることができる。  
-speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusというを用いてtwitchのスタイルシートを上書き。  
+speach translatorはtwitchがダークモード状態だと、字幕背景が透過できないため、stylusというを用いてtwitchのスタイルシートを上書き。
 外見はダークモード状態だがspeach translatorにはライトモードと識別されるように設定。  
 
 拡張機能の管理からスタイルの新規作成
